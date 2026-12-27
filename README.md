@@ -8,6 +8,15 @@ Laboratorios de análisis SOC que voy haciendo mientras me formo como analista. 
 
 ## Índice
 
+### Homelab
+
+| Laboratorio | Tema | Herramientas |
+|---|---|---|
+| [Wazuh y Suricata](homelab/01-wazuh-suricata-lab/) | Despliegue de un SIEM y un IDS, y triaje de eventos | Wazuh, Suricata |
+| [Triaje remoto de Windows](homelab/02-velociraptor-triage/) | Recolección de evidencias y línea de tiempo | Velociraptor, CyLR |
+
+### TryHackMe
+
 | Laboratorio | Plataforma | Tema | Dificultad | Herramientas |
 |---|---|---|---|---|
 | [Introduction to Phishing](tryhackme/introduction-to-phishing/) | TryHackMe · SOC Simulator | Triaje de alertas de phishing | Fácil | Splunk, VirusTotal, Cisco Talos, AbuseIPDB |
