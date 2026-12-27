@@ -4,7 +4,7 @@ Laboratorios de análisis SOC que voy haciendo mientras me formo como analista. 
 
 > **Nota:** las normas de TryHackMe no permiten publicar soluciones de contenido activo. Por eso aquí no hay respuestas ni veredictos por alerta, y los datos del escenario aparecen tapados en las capturas.
 
-> > **Uso de IA:** en los laboratorios de TryHackMe me apoyo en un asistente de IA para aprender el método y redactar los informes en inglés.
+> **Uso de IA:** en los laboratorios de TryHackMe me apoyo en un asistente de IA para aprender el método y redactar los informes en inglés.
 
 ## Índice
 
