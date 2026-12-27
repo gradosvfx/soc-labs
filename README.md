@@ -35,3 +35,6 @@ Soy Dylan Grados, perfil junior de ciberseguridad interesado en SOC y Blue Team.
 - Portfolio: [gradosvfx.github.io](https://gradosvfx.github.io)
 - LinkedIn: [linkedin.com/in/gradosvfx](https://www.linkedin.com/in/gradosvfx)
 - Write-ups de CTF: [ctf-writeups](https://github.com/gradosvfx/ctf-writeups)
+
+
+nota: En los laboratorios de TryHackMe me apoyo en un asistente de IA para aprender el método y redactar los informes en inglés.
