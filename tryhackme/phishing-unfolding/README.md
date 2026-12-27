@@ -10,8 +10,6 @@
 | **SIEM** | Splunk |
 | **Resultado** | Todos los verdaderos positivos identificados · 18 de 19 alertas cerradas bien clasificadas |
 
-Es mi segundo laboratorio SOC. Lo hice de forma guiada, con un asistente de IA como tutor, que me ayudó con los pasos, las búsquedas y la redacción de los informes en inglés.
-
 > Los datos del escenario están tapados. No indico el veredicto de cada alerta ni publico capturas o pasos de la investigación, para respetar las normas de TryHackMe.
 
 ## El escenario
