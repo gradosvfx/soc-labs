@@ -19,6 +19,7 @@ Laboratorios de análisis SOC que voy haciendo mientras me formo como analista. 
 |---|---|---|---|---|
 | [Introduction to Phishing](tryhackme/introduction-to-phishing/) | TryHackMe · SOC Simulator | Triaje de alertas de phishing | Fácil | Splunk, VirusTotal, Cisco Talos, AbuseIPDB |
 | [Phishing Unfolding](tryhackme/phishing-unfolding/) | TryHackMe · SOC Simulator | Del phishing a la exfiltración de datos | Media | Splunk, Sysmon, PowerShell, análisis de adjuntos |
+| [Repossessed](tryhackme/repossessed/) | TryHackMe · SOC Simulator | Intrusión en varios equipos, del acceso inicial al robo de datos | Media | Splunk, Sysmon, PowerShell, registros de Windows |
 
 ## Estructura
 
