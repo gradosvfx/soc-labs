@@ -10,8 +10,6 @@
 | **SIEM** | Splunk |
 | **Resultado** | 3 alertas cerradas, las 3 bien clasificadas |
 
-Fue mi primer laboratorio SOC. Lo hice de forma guiada, con un asistente de IA como tutor, que me ayudó con los pasos y con la redacción de los informes en inglés.
-
 > Los datos del escenario están tapados y no indico el veredicto de cada alerta, para respetar las normas de TryHackMe.
 
 ## El escenario
