@@ -10,8 +10,6 @@
 | **SIEM** | Splunk |
 | **Resultado** | Todos los verdaderos positivos identificados · 8 de 9 alertas bien clasificadas |
 
-Es mi tercer laboratorio SOC.
-
 > No indico el veredicto de cada alerta ni publico datos, capturas o pasos de la investigación, para respetar las normas de TryHackMe.
 
 ## El escenario
