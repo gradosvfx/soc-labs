@@ -2,8 +2,6 @@
 
 Laboratorios de análisis SOC que voy haciendo mientras me formo como analista. En cada uno explico **qué practiqué, qué método seguí, qué herramientas usé y qué aprendí**.
 
-![SOC Simulator de TryHackMe](img/portada-soc-simulator.png)
-
 > **Nota:** las normas de TryHackMe no permiten publicar soluciones de contenido activo. Por eso aquí no hay respuestas ni veredictos por alerta, y los datos del escenario aparecen tapados en las capturas.
 
 ## Índice
