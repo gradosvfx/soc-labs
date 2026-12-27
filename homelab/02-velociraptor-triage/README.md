@@ -29,18 +29,18 @@ La recolección tardó unos dos minutos y medio y devolvió un ZIP de unos 107 M
 
 ## 3. Línea de tiempo
 
-Los navegadores guardan la hora en microsegundos desde 1601. La he convertido a UTC. Las horas de los archivos son las que muestra Windows, en hora local.
+Los navegadores guardan la hora en microsegundos desde 1601. La he convertido a UTC. Las horas de Prefetch y Recent, que Windows muestra en hora local, también están pasadas a UTC.
 
-| Fecha y hora | Qué ocurrió | Evidencia |
+| Fecha y hora (UTC) | Qué ocurrió | Evidencia |
 |---|---|---|
-| 27/03/2026 20:25:44 UTC | Búsqueda de «google chrome» | Historial de Edge |
-| 27/03/2026 20:25:51 UTC | Página posterior a la descarga de Chrome | Historial de Edge |
-| 27/03/2026 21:29 (local) | Ejecución del instalador de Chrome | Prefetch |
-| 27/03/2026 20:33:32 UTC | Búsqueda de YouTube | Historial de Chrome |
-| 06/04/2026 21:02 (local) | Ejecución de otra versión del instalador | Prefetch |
-| 06/04/2026 21:10 (local) | Apertura de `velociraptor_test` | Carpeta Recent |
-| 06/04/2026 19:12:51 UTC | Inicio del registro de una cuenta de Google | Historial de Chrome |
-| 06/04/2026 19:20:43 UTC | Última visita a YouTube | Historial de Chrome |
+| 27/03/2026 20:25:44 | Búsqueda de «google chrome» | Historial de Edge |
+| 27/03/2026 20:25:51 | Página posterior a la descarga de Chrome | Historial de Edge |
+| 27/03/2026 20:29 | Ejecución del instalador de Chrome | Prefetch |
+| 27/03/2026 20:33:32 | Búsqueda de YouTube | Historial de Chrome |
+| 06/04/2026 19:02 | Ejecución de otra versión del instalador | Prefetch |
+| 06/04/2026 19:10 | Apertura de `velociraptor_test` | Carpeta Recent |
+| 06/04/2026 19:12:51 | Inicio del registro de una cuenta de Google | Historial de Chrome |
+| 06/04/2026 19:20:43 | Última visita a YouTube | Historial de Chrome |
 
 ![Historial de Edge](img/04-historial-edge.png)
 
